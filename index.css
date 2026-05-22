@@ -1,0 +1,93 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    background: linear-gradient(135deg, #1e2229, #2c323f);
+    color: #ffffff;
+    padding: 30px 10px;
+    margin: 0;
+    min-height: 100vh;
+}
+
+h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+    background: linear-gradient(45deg, #5f9ea0, #00d2ff); /* Combinando com o novo tema azul */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    padding: 0 15px;
+}
+
+video {
+    width: 100%;
+    max-width: 550px;
+    border: 4px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    transform: scaleX(-1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    background-color: #000;
+}
+
+.botoes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+button {
+    width: 140px;
+    height: 45px;
+    font-size: 14px;
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.08);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(5px);
+}
+
+/* Modificado: Efeito hover com as novas cores */
+button:hover {
+    background: linear-gradient(45deg, #5f9ea0, #00d2ff); /* CadetBlue para Azul Claro */
+    border-color: transparent;
+    box-shadow: 0 5px 15px rgba(0, 210, 255, 0.4); /* Sombra azulada combinando */
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(1px);
+}
+
+.photos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    max-width: 900px;
+    margin: 20px auto 0 auto;
+}
+
+canvas {
+    width: 180px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    transition: transform 0.3s ease;
+}
+
+canvas:hover {
+    transform: scale(1.05);
+}

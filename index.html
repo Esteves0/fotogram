@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fotogram</title>
+
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Tire sua selfie</h1>
+        <video id="camera" autoplay></video>
+        
+    </div>
+
+    <div class="botoes">
+        <button onclick="capturarFoto('normal')">Normal</button>
+        <button onclick="capturarFoto('cinza')">Cinza</button>
+        <button onclick="capturarFoto('antiga')">Foto antiga</button>
+        <button onclick="capturarFoto('desfoque')">Desfoque</button>
+        <button onclick="capturarFoto('brilho')">Brilho</button>
+        <button onclick="capturarFoto('saturacao')">Saturação</button>
+        <button onclick="capturarFoto('opacidade')">Opacidade</button>
+        <button onclick="capturarFoto('inverter')">Foto invertida</button>
+
+
+    </div>
+
+    <br><br>
+    <div id="photos" class="photos"></div>
+    
+</body>
+
+<script src="index.js"></script>
+</html>
